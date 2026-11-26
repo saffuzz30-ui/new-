@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d24">
+  <meta name="description" content="A beautiful birthday surprise made especially for Rani.">
+  <title>Happy Birthday Wifeyy ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+:root{--bg:#160d24;--bg2:#21112e;--pink:#f3a9c7;--pink2:#d879a5;--rose:#b86c91;--gold:#e8c58c;--cream:#fff4f7;--muted:#d8c8d9;--glass:rgba(255,255,255,.075);--line:rgba(255,255,255,.13);--shadow:0 24px 70px rgba(0,0,0,.3)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{min-height:100vh;background:radial-gradient(circle at 50% 10%,#382044 0,var(--bg) 48%,#100918 100%);color:var(--cream);font-family:'Poppins',sans-serif;overflow-x:hidden}button{font:inherit}.background-glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 55%,rgba(204,113,158,.12),transparent 55%);z-index:0}.background-orb{position:fixed;width:260px;height:260px;border-radius:50%;filter:blur(75px);opacity:.22;pointer-events:none}.orb-one{background:#bd5c96;top:8%;left:-100px}.orb-two{background:#7656bd;right:-100px;bottom:5%}.particles{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:1}.particle{position:absolute;bottom:-30px;color:#f5b8d1;opacity:0;animation:floatUp linear infinite}.screen{position:relative;z-index:2;display:none;min-height:100svh;width:100%;padding:clamp(28px,6vw,72px) 20px;align-items:center;justify-content:center;text-align:center;overflow:hidden}.screen.active{display:flex;animation:screenIn .65s ease both}@keyframes screenIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}.eyebrow{font-size:.7rem;letter-spacing:.28em;color:var(--gold);font-weight:600;margin-bottom:14px}.screen h1,.screen h2{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.03}.screen h1{font-size:clamp(2.7rem,7vw,5.6rem)}.screen h2{font-size:clamp(2.2rem,5vw,4rem)}.screen h1 span,.screen h2 span{color:var(--pink);font-style:italic}.section-subtitle{color:var(--muted);font-size:.9rem;margin:12px auto 0;max-width:560px}.music-btn{position:fixed;z-index:20;right:22px;top:20px;width:46px;height:46px;border:1px solid var(--line);border-radius:50%;background:rgba(36,19,47,.78);color:var(--gold);font-size:1.35rem;cursor:pointer;backdrop-filter:blur(12px);box-shadow:var(--shadow);transition:.25s}.music-btn:hover{transform:translateY(-3px);background:#482746}.music-btn.playing{box-shadow:0 0 0 6px rgba(243,169,199,.12),0 0 25px #c96f9a}
+.main-btn{display:inline-flex;align-items:center;justify-content:center;gap:18px;margin-top:28px;padding:14px 25px;border:1px solid rgba(255,255,255,.24);border-radius:999px;background:linear-gradient(120deg,#d982a9,#a85e91);color:#fff;font-weight:600;font-size:.82rem;letter-spacing:.03em;cursor:pointer;box-shadow:0 12px 30px rgba(195,102,151,.23);transition:transform .25s,box-shadow .25s,filter .25s}.main-btn span{font-size:1.2rem}.main-btn:hover{transform:translateY(-4px);box-shadow:0 17px 38px rgba(195,102,151,.35);filter:brightness(1.08)}.main-btn:focus-visible,.key:focus-visible,.music-btn:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.phone{position:relative;width:min(100%,370px);padding:27px 28px 23px;border:1px solid rgba(255,255,255,.22);border-radius:42px;background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.035));box-shadow:var(--shadow),inset 0 0 0 7px rgba(255,255,255,.025);backdrop-filter:blur(18px)}.phone-notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:82px;height:15px;border-radius:0 0 12px 12px;background:#120b1b}.phone-top{display:flex;justify-content:space-between;font-size:.66rem;color:#d9c8dc;margin:0 3px 28px}.lock-icon{font-size:2rem;margin-bottom:9px}.lock-content h1{font-size:clamp(2.3rem,8vw,3.2rem)}.lock-subtitle{font-size:.78rem;color:var(--muted);margin:12px auto 20px;max-width:250px}.pin-dots{display:flex;justify-content:center;gap:13px;margin:19px 0 10px}.pin-dots span{width:10px;height:10px;border:1px solid #e6b3cc;border-radius:50%;transition:.2s}.pin-dots span.filled{background:var(--pink);box-shadow:0 0 12px var(--pink)}.pin-message{font-size:.7rem;color:#e5c7d7;min-height:20px}.pin-message.error{color:#ff9caa}.keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:11px 14px;width:min(100%,250px);margin:18px auto 0}.key{aspect-ratio:1;border:1px solid rgba(255,255,255,.12);border-radius:50%;background:rgba(255,255,255,.075);color:#fff;font-size:1.05rem;cursor:pointer;transition:.2s}.key:hover{background:rgba(243,169,199,.25);border-color:var(--pink);transform:scale(1.05)}.key.delete{color:var(--pink);font-size:1.35rem}.key.empty-key{visibility:hidden}.pin-hint{font-size:.58rem;color:#a995ad;margin-top:13px}.home-line{width:95px;height:4px;border-radius:8px;background:rgba(255,255,255,.45);margin:22px auto 0}
+.welcome-content,.question-content,.final-content,.gift-content,.letter-wrapper,.section-content{width:min(100%,900px);margin:auto}.mini-stars,.question-stars,.final-stars{color:var(--gold);letter-spacing:1rem;font-size:1.1rem;margin-bottom:20px}.welcome-icon{font-size:3.2rem;margin-bottom:12px;animation:softFloat 3s ease-in-out infinite}.welcome-content h1{margin:4px 0 17px}.welcome-divider{display:flex;justify-content:center;align-items:center;color:var(--gold);margin:15px 0}.welcome-divider:before,.welcome-divider:after{content:"";width:55px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}.welcome-divider:after{transform:rotate(180deg)}.welcome-divider span{padding:0 13px}.welcome-text{max-width:570px;margin:0 auto;color:var(--muted);font-size:.94rem;line-height:2}.bottom-decoration{margin-top:48px;color:#bba7bb;font-size:.72rem;letter-spacing:.06em}
+.gift-content{max-width:760px}.gift-hint{font-size:.78rem;color:var(--pink);margin-top:25px}.gift-area{position:relative;display:block;width:230px;height:220px;margin:20px auto 0;border:0;background:transparent;cursor:pointer}.gift-glow{position:absolute;width:210px;height:160px;left:10px;top:30px;border-radius:50%;background:rgba(231,131,178,.18);filter:blur(28px)}.gift-box{position:absolute;width:150px;height:130px;left:40px;top:60px;transition:transform .7s cubic-bezier(.2,.8,.2,1)}.gift-body{position:absolute;bottom:0;width:150px;height:105px;border-radius:7px 7px 12px 12px;background:linear-gradient(130deg,#c86d9c,#8c416e);box-shadow:inset -10px -5px 20px rgba(0,0,0,.16)}.gift-lid{position:absolute;z-index:2;top:0;left:-8px;width:166px;height:35px;border-radius:7px;background:linear-gradient(130deg,#f0a9c8,#bd5c91);transition:transform .7s}.ribbon-horizontal,.ribbon-vertical{position:absolute;background:var(--gold)}.ribbon-horizontal{height:9px;left:0;right:0;top:13px}.ribbon-vertical{width:19px;top:0;bottom:0;left:65px}.bow{position:absolute;top:-22px;left:68px;width:30px;height:22px;border:7px solid var(--gold);border-radius:80% 20% 80% 20%;transform:rotate(25deg)}.gift-shadow{position:absolute;width:170px;height:18px;bottom:4px;left:30px;border-radius:50%;background:rgba(0,0,0,.3);filter:blur(8px)}.gift-area.opened .gift-lid{transform:translate(15px,-48px) rotate(18deg)}.gift-area.opened .gift-box{transform:translateY(-10px) scale(1.04)}.gift-result{display:none;margin:12px auto 0;animation:popIn .6s ease}.gift-result.show{display:block}.gift-result h2{font-size:2.2rem}.gift-result h1{color:var(--pink);font-size:4rem}.gift-result p{color:var(--muted);font-size:.85rem}.gift-heart{font-size:2.2rem;animation:heartbeat 1.2s infinite}.balloons{display:flex;justify-content:center;gap:30px;font-size:1.8rem;margin-bottom:5px}.balloons span{animation:softFloat 2s ease-in-out infinite}.balloons span:nth-child(2){animation-delay:.3s}.balloons span:nth-child(3){animation-delay:.6s}
+.letter-card{position:relative;max-width:660px;margin:30px auto 0;padding:clamp(25px,5vw,48px);text-align:left;border:1px solid rgba(232,197,140,.28);border-radius:15px;background:linear-gradient(135deg,rgba(255,247,239,.12),rgba(255,255,255,.045));box-shadow:var(--shadow);overflow:hidden}.letter-card:before{content:"";position:absolute;inset:9px;border:1px solid rgba(232,197,140,.14);border-radius:9px;pointer-events:none}.letter-decoration{text-align:right;color:var(--gold)}.letter-top{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--gold);margin:10px 0 15px}.letter-card p{min-height:150px;white-space:pre-line;color:#f2e4ed;font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.8}.signature{text-align:right;color:var(--pink);font-family:'Cormorant Garamond',serif;font-size:1.3rem;margin-top:18px}.hidden-btn{opacity:0;pointer-events:none;transform:translateY(10px)}.hidden-btn.visible{opacity:1;pointer-events:auto;transform:none}
+.memory-grid,.reasons-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:35px 0 5px}.memory-card{position:relative;min-width:0;height:260px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--glass);box-shadow:var(--shadow)}.memory-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.memory-card:hover img{transform:scale(1.08)}.memory-overlay{position:absolute;inset:auto 0 0;padding:40px 13px 14px;text-align:left;background:linear-gradient(transparent,rgba(15,8,22,.9));display:flex;flex-direction:column;gap:3px}.memory-overlay span{font-family:'Cormorant Garamond',serif;font-size:1.35rem}.memory-overlay small{color:#e3cbd9;font-size:.65rem}.reason-card{position:relative;padding:25px 17px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.035));box-shadow:0 15px 35px rgba(0,0,0,.16);transition:.3s}.reason-card:hover{transform:translateY(-7px);border-color:rgba(243,169,199,.45)}.reason-number{position:absolute;right:15px;top:12px;color:rgba(232,197,140,.5);font-family:'Cormorant Garamond',serif;font-size:1.3rem}.reason-icon{font-size:2rem;margin:12px 0}.reason-card h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--pink);margin-bottom:8px}.reason-card p{font-size:.72rem;line-height:1.8;color:var(--muted)}
+.question-content{max-width:700px}.question-icon{font-size:3.2rem;margin:10px 0 18px;animation:softFloat 3s infinite}.question-content h1{max-width:700px;margin:0 auto}.question-content>p:last-of-type{color:var(--muted);margin-top:20px;font-size:.9rem}.big-btn{padding:17px 34px;font-size:.9rem}
+.final-screen{background:radial-gradient(ellipse at center,rgba(128,61,105,.3),transparent 65%)}.final-content{max-width:760px}.cake{position:relative;width:190px;height:150px;margin:0 auto 35px}.cake-bottom,.cake-middle,.cake-top{position:absolute;left:50%;transform:translateX(-50%);border-radius:10px 10px 14px 14px;background:linear-gradient(100deg,#e9a6c1,#b75e91);box-shadow:inset 0 -8px 0 rgba(114,47,83,.12)}.cake-bottom{bottom:0;width:190px;height:48px}.cake-middle{bottom:43px;width:155px;height:43px;background:linear-gradient(100deg,#f6c4d5,#d77fa9)}.cake-top{bottom:81px;width:120px;height:34px;background:linear-gradient(100deg,#ffe0e9,#e89cbb)}.cake-top:after,.cake-middle:after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:12px;border-radius:50%;background:#fff0f5}.candle{position:absolute;z-index:3;bottom:110px;width:7px;height:35px;border-radius:3px;background:repeating-linear-gradient(135deg,#fff 0 5px,#d77fa9 5px 9px)}.candle1{left:65px}.candle2{left:92px;bottom:115px}.candle3{right:65px}.flame{position:absolute;z-index:4;bottom:147px;width:11px;height:17px;border-radius:80% 10% 70% 40%;background:linear-gradient(#fff5a8,#ff9b48);transform:rotate(45deg);filter:drop-shadow(0 0 8px #ffb85e);animation:flicker .5s infinite alternate}.flame1{left:63px}.flame2{left:90px;bottom:152px}.flame3{right:63px}.final-content h1{font-size:clamp(2.7rem,7vw,5rem)}.final-message{max-width:570px;margin:22px auto;color:var(--muted);line-height:1.9;font-size:.9rem}.final-wish{color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:1.45rem;letter-spacing:.04em}.fireworks{position:absolute;inset:0;pointer-events:none}.confetti{position:fixed;z-index:30;top:-20px;width:8px;height:13px;pointer-events:none;animation:confettiFall 3.2s linear forwards}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-110vh) rotate(260deg);opacity:0}}@keyframes softFloat{50%{transform:translateY(-9px)}}@keyframes popIn{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}@keyframes heartbeat{50%{transform:scale(1.16)}}@keyframes flicker{to{transform:rotate(35deg) scale(.88);opacity:.8}}@keyframes confettiFall{to{transform:translateY(110vh) rotate(720deg);opacity:.2}}
+@media(max-width:850px){.memory-grid,.reasons-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.memory-card{height:280px}.screen{padding:65px 20px 45px}}
+@media(max-width:520px){.music-btn{top:12px;right:12px;width:40px;height:40px}.screen{padding:65px 16px 35px}.phone{padding:25px 20px 20px;border-radius:34px}.phone-top{margin-bottom:22px}.keypad{gap:9px 12px;width:min(100%,230px)}.key{font-size:1rem}.welcome-text{font-size:.82rem;line-height:1.9}.bottom-decoration{margin-top:32px}.memory-grid,.reasons-grid{grid-template-columns:1fr 1fr;gap:11px}.memory-card{height:210px;border-radius:12px}.memory-overlay{padding:32px 9px 10px}.memory-overlay span{font-size:1.1rem}.memory-overlay small{font-size:.58rem}.reason-card{padding:20px 12px}.reason-card p{font-size:.66rem}.reason-card h3{font-size:1.25rem}.letter-card{padding:25px 21px}.letter-card p{font-size:1.1rem;min-height:175px}.signature{font-size:1.15rem}.gift-area{transform:scale(.9);margin-top:8px}.gift-result h1{font-size:3.2rem}.cake{transform:scale(.85);margin-bottom:15px}.final-message{font-size:.8rem}.final-wish{font-size:1.2rem}.main-btn{padding:13px 21px;font-size:.75rem}.eyebrow{font-size:.62rem;letter-spacing:.22em}}
+@media(max-width:360px){.memory-grid,.reasons-grid{grid-template-columns:1fr}.memory-card{height:245px}.phone{padding-left:15px;padding-right:15px}.keypad{gap:8px}.screen h1{font-size:2.55rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+
+
+
+  </style>
+</head>
+<body>
+  <div class="background-glow"></div><div class="background-orb orb-one"></div><div class="background-orb orb-two"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+  <audio id="birthdayMusic" loop preload="none"><source src="birthday.mp3" type="audio/mpeg"></audio>
+  <button class="music-btn" id="musicBtn" aria-label="Toggle background music" title="Music"><span id="musicIcon">♫</span></button>
+
+  <section class="screen active" id="lockScreen">
+    <div class="phone">
+      <div class="phone-notch"></div>
+      <div class="phone-top"><span id="phoneTime">12:00</span><span>● ● ●</span></div>
+      <div class="lock-content">
+        <div class="lock-icon">🔐</div><p class="eyebrow">A LITTLE SURPRISE AWAITS</p>
+        <h1>Unlock Your <span>Surprise</span></h1>
+        <p class="lock-subtitle">A special day deserves a special surprise.</p>
+        <div class="pin-dots" id="pinDots" aria-label="Six digit passcode"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="pin-message" id="pinMessage" aria-live="polite">Enter your 6-digit password</p>
+        <div class="keypad">
+          <button class="key" data-number="1">1</button><button class="key" data-number="2">2</button><button class="key" data-number="3">3</button>
+          <button class="key" data-number="4">4</button><button class="key" data-number="5">5</button><button class="key" data-number="6">6</button>
+          <button class="key" data-number="7">7</button><button class="key" data-number="8">8</button><button class="key" data-number="9">9</button>
+          <button class="key empty-key" disabled></button><button class="key" data-number="0">0</button><button class="key delete" id="deletePin" aria-label="Delete last digit">⌫</button>
+        </div>
+        <p class="pin-hint">Hint: set your own code in script.js</p>
+      </div><div class="home-line"></div>
+    </div>
+  </section>
+
+  <section class="screen" id="welcomeScreen"><div class="welcome-content">
+    <div class="mini-stars">✦ ✧ ✦</div><div class="welcome-icon">🌷</div><p class="eyebrow">THE MOMENT HAS ARRIVED</p>
+    <h1>Hey, <span>Wifeyy</span> ❤️</h1><div class="welcome-divider"><span>✧</span></div>
+    <p class="welcome-text">Someone has prepared a little journey just for you. It isn't just a birthday wish... It's a collection of beautiful surprises, created to make your special day even brighter.</p>
+    <button class="main-btn" id="startBtn">Begin The Surprise <span>→</span></button>
+    <div class="bottom-decoration">Made with love and happiness ✨</div>
+  </div></section>
+
+  <section class="screen" id="giftScreen"><div class="gift-content">
+    <p class="eyebrow">FIRST SURPRISE</p><h2>Something Special <span>Is Waiting...</span></h2><p class="section-subtitle">A little gift, filled with happiness.</p>
+    <p class="gift-hint">Tap the gift to open it 🎁</p>
+    <button class="gift-area" id="giftArea" aria-label="Open the birthday gift">
+      <div class="gift-glow"></div><div class="gift-box" id="giftBox"><div class="gift-lid"><div class="ribbon-horizontal"></div><div class="bow"></div></div><div class="gift-body"><div class="ribbon-vertical"></div></div></div><div class="gift-shadow"></div>
+    </button>
+    <div class="gift-result" id="giftResult"><div class="balloons"><span>🎈</span><span>🎈</span><span>🎈</span></div><div class="gift-heart">💖</div><h2>Happy Birthday</h2><h1>Wifeyy</h1><p>And this is only the beginning...</p><button class="main-btn" id="messageBtn">Continue <span>→</span></button></div>
+  </div></section>
+
+  <section class="screen" id="messageScreen"><div class="letter-wrapper">
+    <div class="envelope-icon">💌</div><p class="eyebrow">A LITTLE LETTER</p><h2>A Special Note <span>For You</span></h2><p class="section-subtitle">Some wishes deserve more than just a message.</p>
+    <div class="letter-card"><div class="letter-decoration">✦</div><div class="letter-top">Dear Janu,</div><p id="typewriterText"></p><div class="signature">With lots of good wishes ❤️</div></div>
+    <button class="main-btn hidden-btn" id="memoryBtn">See The Memories <span>→</span></button>
+  </div></section>
+
+  <section class="screen" id="memoryScreen"><div class="section-content">
+    <p class="eyebrow">LITTLE MOMENTS</p><h2>Beautiful Memories <span>✨</span></h2><p class="section-subtitle">A collection of moments worth remembering.</p>
+    <div class="memory-grid">
+      <div class="memory-card"><img src="WhatsApp Image 2026-11-26 at 12.33.34 PM (1).jpeg" alt="Beautiful memory one" loading="lazy"><div class="memory-overlay"><span>Memory One</span><small>A beautiful moment</small></div></div>
+      <div class="memory-card"><img src="WhatsApp Image 2026-11-26 at 12.33.34 PM.jpeg" alt="Beautiful memory two" loading="lazy"><div class="memory-overlay"><span>Memory Two</span><small>One to remember</small></div></div>
+      <div class="memory-card"><img src="WhatsApp Image 2026-11-26 at 12.33.35 PM.jpeg" alt="Beautiful memory three" loading="lazy"><div class="memory-overlay"><span>Memory Three</span><small>A special day</small></div></div>
+      <div class="memory-card"><img src="WhatsApp Image 2026-11-26 at 12.33.34 PM (2).jpeg" alt="Beautiful memory four" loading="lazy"><div class="memory-overlay"><span>Memory Four</span><small>Forever memorable</small></div></div>
+    </div><button class="main-btn" id="reasonsBtn">There's More ❤️ <span>→</span></button>
+  </div></section>
+
+  <section class="screen" id="reasonsScreen"><div class="section-content">
+    <p class="eyebrow">A FEW LITTLE THINGS</p><h2>Why You're Special <span>💖</span></h2><p class="section-subtitle">Four little things that make this day special.</p>
+    <div class="reasons-grid">
+      <article class="reason-card"><div class="reason-number">01</div><div class="reason-icon">✨</div><h3>Your Smile</h3><p>Some smiles have a way of making an ordinary moment feel special.</p></article>
+      <article class="reason-card"><div class="reason-number">02</div><div class="reason-icon">🌸</div><h3>Your Energy</h3><p>You bring your own little spark wherever you go.</p></article>
+      <article class="reason-card"><div class="reason-number">03</div><div class="reason-icon">💫</div><h3>Your Kindness</h3><p>Small acts of kindness can become someone's favorite memory.</p></article>
+      <article class="reason-card"><div class="reason-number">04</div><div class="reason-icon">🦋</div><h3>Your Uniqueness</h3><p>There is something wonderfully unique about simply being yourself.</p></article>
+    </div><button class="main-btn" id="questionBtn">One Last Thing... <span>→</span></button>
+  </div></section>
+
+  <section class="screen" id="questionScreen"><div class="question-content">
+    <div class="question-stars">✦ ✧ ✦ ✧ ✦</div><div class="question-icon">🎁</div><p class="eyebrow">FINAL SURPRISE</p>
+    <h1>Ready For The <span>Big Moment?</span></h1><p>One last surprise is waiting just for you.</p>
+    <button class="main-btn big-btn" id="finalBtn">YES, SHOW ME! ✨</button>
+  </div></section>
+
+  <section class="screen final-screen" id="finalScreen"><div class="fireworks" id="fireworks"></div><div class="final-content">
+    <div class="final-stars">✦ ✧ ✦ ✧ ✦</div><div class="cake"><div class="flame flame1"></div><div class="flame flame2"></div><div class="flame flame3"></div><div class="candle candle1"></div><div class="candle candle2"></div><div class="candle candle3"></div><div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div></div>
+    <p class="eyebrow">TODAY IS YOUR DAY</p><h1>Happy Birthday <span>Wifeyy</span> 🎂</h1>
+    <p class="final-message">May your days be filled with happiness, beautiful memories, laughter, peaceful moments and countless reasons to smile.</p>
+    <div class="final-wish">✨ Stay Amazing. Keep Smiling. ✨</div><button class="main-btn" id="replayBtn">Experience Again ↻</button>
+  </div></section>
+
+  <div id="confettiContainer" aria-hidden="true"></div>
+  <script>
+
+    // Change this code to your own 6-digit PIN.
+const CORRECT_PIN = "271130";
+
+const screens = [...document.querySelectorAll(".screen")];
+const pinDots = [...document.querySelectorAll("#pinDots span")];
+const pinMessage = document.getElementById("pinMessage");
+const music = document.getElementById("birthdayMusic");
+const musicBtn = document.getElementById("musicBtn");
+const musicIcon = document.getElementById("musicIcon");
+let enteredPin = "";
+let typingTimer = null;
+
+function showScreen(id) {
+  screens.forEach(screen => screen.classList.toggle("active", screen.id === id));
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+function updatePin() {
+  pinDots.forEach((dot, index) => dot.classList.toggle("filled", index < enteredPin.length));
+}
+function addDigit(digit) {
+  if (enteredPin.length >= 6) return;
+  enteredPin += digit;
+  updatePin();
+  pinMessage.classList.remove("error");
+  pinMessage.textContent = "Enter your 6-digit password";
+  if (enteredPin.length === 6) {
+    if (enteredPin === CORRECT_PIN) {
+      pinMessage.textContent = "Unlocked! Welcome ✨";
+      setTimeout(() => {
+        showScreen("welcomeScreen");
+        startMusic();
+      }, 450);
+    } else {
+      pinMessage.textContent = "Incorrect code. Try again.";
+      pinMessage.classList.add("error");
+      setTimeout(() => { enteredPin = ""; updatePin(); }, 650);
+    }
+  }
+}
+document.querySelectorAll("[data-number]").forEach(button => {
+  button.addEventListener("click", () => addDigit(button.dataset.number));
+});
+document.getElementById("deletePin").addEventListener("click", () => {
+  enteredPin = enteredPin.slice(0, -1);
+  updatePin();
+  pinMessage.textContent = "Enter your 6-digit password";
+  pinMessage.classList.remove("error");
+});
+document.addEventListener("keydown", event => {
+  if (!document.getElementById("lockScreen").classList.contains("active")) return;
+  if (/^[0-9]$/.test(event.key)) addDigit(event.key);
+  if (event.key === "Backspace") document.getElementById("deletePin").click();
+});
+function updateClock() {
+  document.getElementById("phoneTime").textContent = new Date().toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"});
+}
+updateClock();
+setInterval(updateClock, 30000);
+
+async function startMusic() {
+  try {
+    await music.play();
+    musicBtn.classList.add("playing");
+    musicIcon.textContent = "♫";
+  } catch (_) {
+    // Browsers may require a fresh tap before audio can start.
+  }
+}
+musicBtn.addEventListener("click", async () => {
+  if (music.paused) await startMusic();
+  else {
+    music.pause();
+    musicBtn.classList.remove("playing");
+    musicIcon.textContent = "♪";
+  }
+});
+document.getElementById("startBtn").addEventListener("click", () => showScreen("giftScreen"));
+
+const giftArea = document.getElementById("giftArea");
+const giftResult = document.getElementById("giftResult");
+giftArea.addEventListener("click", () => {
+  if (giftArea.classList.contains("opened")) return;
+  giftArea.classList.add("opened");
+  setTimeout(() => {
+    giftArea.hidden = true;
+    giftResult.classList.add("show");
+    launchConfetti(70);
+  }, 700);
+});
+document.getElementById("messageBtn").addEventListener("click", () => {
+  showScreen("messageScreen");
+  startTypewriter();
+});
+
+const letterText = "Today is all about celebrating you and the wonderful person you are. I hope this new year of your life brings you fresh opportunities, peaceful days, exciting adventures and countless reasons to smile. May every little dream find its way closer to becoming real. Keep believing in yourself, keep shining in your own way, and never forget how much happiness you deserve. Have a truly beautiful birthday!";
+function startTypewriter() {
+  const target = document.getElementById("typewriterText");
+  const nextBtn = document.getElementById("memoryBtn");
+  if (typingTimer) clearInterval(typingTimer);
+  target.textContent = "";
+  nextBtn.classList.remove("visible");
+  let index = 0;
+  typingTimer = setInterval(() => {
+    target.textContent += letterText[index++];
+    if (index >= letterText.length) {
+      clearInterval(typingTimer);
+      nextBtn.classList.add("visible");
+    }
+  }, 24);
+}
+document.getElementById("memoryBtn").addEventListener("click", () => showScreen("memoryScreen"));
+document.getElementById("reasonsBtn").addEventListener("click", () => showScreen("reasonsScreen"));
+document.getElementById("questionBtn").addEventListener("click", () => showScreen("questionScreen"));
+document.getElementById("finalBtn").addEventListener("click", () => {
+  showScreen("finalScreen");
+  launchConfetti(150);
+  launchFireworks();
+});
+document.getElementById("replayBtn").addEventListener("click", () => {
+  enteredPin = "";
+  updatePin();
+  pinMessage.textContent = "Enter your 6-digit password";
+  giftArea.hidden = false;
+  giftArea.classList.remove("opened");
+  giftResult.classList.remove("show");
+  if (typingTimer) clearInterval(typingTimer);
+  document.getElementById("typewriterText").textContent = "";
+  document.getElementById("memoryBtn").classList.remove("visible");
+  showScreen("lockScreen");
+});
+
+function launchConfetti(amount = 60) {
+  const holder = document.getElementById("confettiContainer");
+  for (let i = 0; i < amount; i++) {
+    const piece = document.createElement("i");
+    piece.className = "confetti";
+    piece.style.left = Math.random() * 100 + "vw";
+    piece.style.background = ["#f3a9c7","#e8c58c","#b98bd5","#fff0f5","#d879a5"][Math.floor(Math.random()*5)];
+    piece.style.animationDelay = Math.random() * 1.2 + "s";
+    piece.style.animationDuration = 2.4 + Math.random() * 2 + "s";
+    piece.style.transform = `rotate(${Math.random()*180}deg)`;
+    holder.appendChild(piece);
+    setTimeout(() => piece.remove(), 5200);
+  }
+}
+function launchFireworks() {
+  const holder = document.getElementById("fireworks");
+  for (let i = 0; i < 16; i++) {
+    const burst = document.createElement("span");
+    burst.textContent = ["✦","✧","✷","❋"][i % 4];
+    burst.style.position = "absolute";
+    burst.style.left = Math.random()*90+5+"%";
+    burst.style.top = Math.random()*75+5+"%";
+    burst.style.color = ["#f3a9c7","#e8c58c","#d7a7ef"][i%3];
+    burst.style.fontSize = 12+Math.random()*20+"px";
+    burst.style.animation = `softFloat ${1.2+Math.random()*1.5}s ease-in-out infinite`;
+    burst.style.animationDelay = Math.random()+"s";
+    holder.appendChild(burst);
+  }
+}
+function createParticles() {
+  const holder = document.getElementById("particles");
+  const symbols = ["✦","✧","·","♡"];
+  for (let i = 0; i < 24; i++) {
+    const particle = document.createElement("span");
+    particle.className = "particle";
+    particle.textContent = symbols[i % symbols.length];
+    particle.style.left = Math.random()*100+"%";
+    particle.style.fontSize = 8+Math.random()*13+"px";
+    particle.style.animationDuration = 9+Math.random()*13+"s";
+    particle.style.animationDelay = Math.random()*12+"s";
+    holder.appendChild(particle);
+  }
+}
+createParticles();
+
+
+
+
+
+  </script>
+</body>
+</html>
